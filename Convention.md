@@ -23,6 +23,11 @@ type : subject [#issue_num]
 - 브랜치 이름
   - ex. feature/12
 
+- 브랜치 전략
+
+![스크린샷 2023-08-07 오후 5 15 16](https://github.com/OhSonDoSon/BalanceGame/assets/50348901/bf924b7e-ea26-4ef9-8e00-5bb75a8c3c13)
+
+
 ## Code
 
 ### Front-end

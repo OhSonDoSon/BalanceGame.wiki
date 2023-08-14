@@ -1,3 +1,3 @@
 ## ERD
 
-<img width="837" alt="230808_sqlErd" src="https://github.com/OhSonDoSon/BalanceGame/assets/50348496/c999e84f-d250-412e-bf1c-5604653eb3ac">
+![스크린샷 2023-08-14 오후 3 16 43](https://github.com/OhSonDoSon/BalanceGame/assets/50348496/117844bb-4f70-4321-872d-1e632c573792)

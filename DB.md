@@ -1,6 +1,7 @@
 ## ERD
 
-![스크린샷 2023-08-14 오후 3 16 43](https://github.com/OhSonDoSon/BalanceGame/assets/50348496/117844bb-4f70-4321-872d-1e632c573792)
+![스크린샷 2023-08-16 오전 10 42 18](https://github.com/OhSonDoSon/BalanceGame/assets/50348496/ecb27d90-04bf-46e6-9597-f59abcdfcbe0)
+
 
 ## DDL
 
@@ -10,7 +11,7 @@ CREATE TABLE `member` (
 	`member_id`	bigint	NOT NULL AUTO_INCREMENT COMMENT '회원 고유번호',
 	`email`	varchar(50)	NOT NULL	COMMENT '회원 이메일',
 	`password`	varchar(30)	NOT NULL	COMMENT '회원 비밀번호',
-	`type`	varchar(15)	NOT NULL	COMMENT '회원가입 경로',
+	`auth_provider` varchar(15)	NOT NULL	COMMENT '인증 출처',
     primary key(`member_id`)
 );
 
